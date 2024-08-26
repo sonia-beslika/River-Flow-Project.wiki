@@ -6,9 +6,9 @@ It's a lifesaver when installations go wrong or you get error messages you don't
 
 GitHub Copilot helped me navigate my way when things went wrong:
 
-- Setting up SSH authentication to link VS Code on my local machine to my GitHub account
+- setting up SSH authentication to link VS Code on my local machine to my GitHub account
 
-- Setting up a virtual environment for my project's libraries and packages
+- setting up a virtual environment for my project's libraries and packages
 
 Some official documentation to understanding environments: https://code.visualstudio.com/docs/python/environments
 
