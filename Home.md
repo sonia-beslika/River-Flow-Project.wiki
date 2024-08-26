@@ -1,4 +1,4 @@
-### This wiki provides extra info on the resources and tools that helped me get started 📚 
+### This wiki provides background info on the resources and tools that helped me get started 📚 
 
  1. [Learning Python](https://github.com/sonia-beslika/river-flow/wiki/Learning-Python)
 
