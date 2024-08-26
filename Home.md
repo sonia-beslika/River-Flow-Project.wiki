@@ -2,9 +2,9 @@
 
 1. [Learning Python](https://github.com/sonia-beslika/river-flow/wiki/Learning-Python)
 
-2. [Learning Git]()
+2. [Learning Git](https://github.com/sonia-beslika/river-flow/wiki/Learning-Git)
 
-3. Learning GitHub
+3. [Learning GitHub]()
 
 4. Learning VS Code
 
