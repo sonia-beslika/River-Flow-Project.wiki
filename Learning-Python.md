@@ -12,6 +12,6 @@ Though convenient, providers like DataCamp or a university module put you in a n
 
 I will lay out those tools in the rest of this wiki!
 
-Some of the tasks that caused me the biggest trouble for this project were in the initial preparation of data. 
+Some of the tasks that caused me the biggest trouble for this project were during the initial preparation of data. 
 
 I topped up my learning on importing data, cleaning data or working with dates and time with DataCamp courses and troubleshooted my way out of confusing situations with GitHub Copilot in VS Code. 
