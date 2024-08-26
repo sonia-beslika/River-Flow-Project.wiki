@@ -8,7 +8,7 @@ Learning environments like DataCamp and CodeCademy are convenient and in DataCam
  
 [FreeCodeCamp](https://www.freecodecamp.org/) also offers something similar to DataCamp and CodeCademy but for free.
 
-Though convenient, instructors like DataCamp or a university module put you in a nursery environment and I found it difficult to make the transition from guided learning to setting myself up to be independent and knowing what tools I needed.
+Though convenient, providers like DataCamp or a university module put you in a nursery environment and I found it difficult to make the transition from guided learning to setting myself up to be independent and knowing what tools I needed.
 
 I will lay out those tools in the rest of this wiki!
 
