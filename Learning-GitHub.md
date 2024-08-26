@@ -8,7 +8,7 @@ I topped up the book with YouTube videos but the book gave me the order in which
 
 To learn GitHub, you'll need to sign up for an account. After you've done that, if you're a student you can upgrade to a *pro* plan with your student credentials here: https://github.com/education/students. This will give you access to GitHub Copilot which is an amazing resource.
 
-GitHub Pages is a cool feature: it means you can create websites for free!
+GitHub Pages is a cool feature on GitHub: it means you can create websites for free!
 
 The worst thing about learning Git and GitHub are all the strange words - this is a good page to bookmark: 
 
