@@ -10,7 +10,7 @@ GitHub Copilot helped me find my way when things went wrong:
 
 - setting up a virtual environment for my project's libraries and packages
 
-Some official documentation to understanding environments: https://code.visualstudio.com/docs/python/environments
+Some official documentation on understanding environments: https://code.visualstudio.com/docs/python/environments
 
 I can't guarantee it'll work for you, but the sequence of git bash commands that worked setting up the environment for my project on my Windows machine (where *myenv* can be the chosen name for the environment) were
 
