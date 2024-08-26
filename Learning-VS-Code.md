@@ -4,7 +4,7 @@ I chose VS Code and I'm really happy with it. This is the official guide to inst
 
 This YouTube video got me using Jupyter Notebooks in VS Code: https://youtu.be/h1sAzPojKMg?si=HcATBL4NjEvbjJpc
 
-And this YouTube video got me set up to use VS Code as my LaTeX editor: https://youtu.be/4lyHIQl4VM8?si=9oiSAtP8cZ3igPf2
+And this YouTube video got me using VS Code as my LaTeX editor: https://youtu.be/4lyHIQl4VM8?si=9oiSAtP8cZ3igPf2
 
 If you're quite partial to a book, this one is recent and available through the OU Library:Del Sole, A. (2023) *Visual Studio Code Distilled: Evolved Code Editing for Windows, MacOS, and Linux*, 3rd Edition https://library-search.open.ac.uk/permalink/44OPN_INST/kcmm4g/cdi_askewsholts_vlebooks_9781484294840
 
@@ -18,7 +18,25 @@ GitHub Copilot helped me navigate my way when things went wrong:
 
 - Setting up a virtual environment for my project's libraries and packages
 
-Another helpful guide to understanding environments: https://code.visualstudio.com/docs/python/environments
+Some official documentation to understanding environments: https://code.visualstudio.com/docs/python/environments
+
+And I can't guarantee it'll work for you, but the sequence of git bash commands that worked for my project on my Windows (where *myenv* is whatever name you choose) were
+
+```
+pip install virtualenv
+
+virtualenv *myenv*
+
+python -m venv *myenv*
+
+source *myenv*/Scripts/activate
+
+pip install numpy matplotlib ipykernel
+
+python -m ipykernel install --user --name *myenv* -display-name "Python (*myenv*)"
+
+```
+at which point, if all has gone well, you can restart VS Code and select 'Python (*myenv*)' from the list of available kernels for your Jupyter NoteBook to work.
 
 
 
