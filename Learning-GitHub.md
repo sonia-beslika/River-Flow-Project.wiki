@@ -9,8 +9,12 @@ To learn GitHub, you'll need to sign up for an account. After you've done that, 
 
 GitHub Pages is a cool feature: it means you can create websites for free!
 
-The worst thing about learning Git and GitHub are all the strange words - this is a good page to bookmark: https://docs.github.com/en/get-started/learning-about-github/github-glossary
+The worst thing about learning Git and GitHub are all the strange words - this is a good page to bookmark: 
 
-And if you're new to writing with markdown, this is a great website summing up all the syntax: https://www.markdownguide.org/getting-started
+👉 https://docs.github.com/en/get-started/learning-about-github/github-glossary
+
+And if you're new to writing with markdown, this is a great website summing up all the syntax: 
+
+👉 https://www.markdownguide.org/getting-started
 
 
