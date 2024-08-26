@@ -25,18 +25,20 @@ And I can't guarantee it'll work for you, but the sequence of git bash commands 
 ```
 pip install virtualenv
 
-virtualenv *myenv*
+virtualenv myenv
 
-python -m venv *myenv*
+python -m venv myenv
 
-source *myenv*/Scripts/activate
+source myenv/Scripts/activate
 
-pip install numpy matplotlib ipykernel
+pip install numpy pandas matplotlib seaborn ipykernel
 
-python -m ipykernel install --user --name *myenv* -display-name "Python (*myenv*)"
+python -m ipykernel install --user --name myenv -display-name "Python (myenv)"
 
 ```
 at which point, if all has gone well, you can restart VS Code and select 'Python (*myenv*)' from the list of available kernels for your Jupyter NoteBook to work.
+
+If not, GitHub Copilot will sort you out 🙂 
 
 
 
