@@ -6,6 +6,6 @@
 
 3. [Learning GitHub](https://github.com/sonia-beslika/river-flow/wiki/Learning-GitHub)
 
-4. [Learning VS Code]()
+4. [Learning VS Code](https://github.com/sonia-beslika/river-flow/wiki/Learning-VS-Code)
 
-5. Using AI tools
+5. [Using AI tools]()
