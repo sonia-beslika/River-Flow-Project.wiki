@@ -1,4 +1,4 @@
-This wiki provides extra support detailing the resources and tools that helped me get started:
+## This wiki provides extra support detailing the resources and tools that helped me get started:
 
 1. Learning Python
 
