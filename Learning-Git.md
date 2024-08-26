@@ -12,5 +12,9 @@ Here is an example of how version control was useful to me during this project!
 
 I'm new to Jupyter Notebooks and I made the mistake of writing all my code in a single cell 🤦‍♀️ 
 
-I didn't want to mess up my working code in the process of chopping it up between code cells and markdown cells so I created a new branch where I experimented with how I wanted to arrange everything and after I was happy with the version on my branch, I merged it back into the original master copy. If anything had gone wrong as I tried different things, it would have been alright because I would have still had my copy on the main branch.
+I didn't want to mess up my working code in the process of chopping it up between code cells and markdown cells so I created a new branch where I experimented with how I wanted to arrange everything and after I was happy with the version on my branch, I merged it back into the original master copy. 
+
+If anything had gone wrong as I tried different things, it would have been alright because I would have still had my copy on the main branch.
+
+You will need to understand basic git commands to use GitHub.
 
