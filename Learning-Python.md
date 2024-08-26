@@ -1,4 +1,5 @@
 I started this project with about a year's on and off study on DataCamp.
+
 You can see some of the courses I completed here: https://www.datacamp.com/portfolio/soniabeslika
 
 Prior to that, my very first introduction to Python was on the OU course [Physics and Space: SM123](https://www.open.ac.uk/courses/qualifications/details/sm123).
