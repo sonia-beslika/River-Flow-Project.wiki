@@ -16,9 +16,9 @@ GitHub Copilot helped me navigate my way when things went wrong:
 
 - Setting up SSH authentication to link VS Code on my local machine to my GitHub account
 
-- Setting up a virtual environment for my project's libraries and packages.
+- Setting up a virtual environment for my project's libraries and packages
 
-A helpful guide to environments: https://code.visualstudio.com/docs/python/environments
+Another helpful guide to understanding environments: https://code.visualstudio.com/docs/python/environments
 
 
 
