@@ -1,10 +1,16 @@
 Git is a version control system that tracks changes and revisions to code.
 
-Git is a unix-based command line program. If you have never used the terminal on your computer (I hadn't till a couple of months ago), a bit of practice writing shell commands will be really helpful. DataCamp and CodeCademy have some good courses with interactive exercises.
+Git is a unix-based command line program. If you have never used the terminal on your computer (I hadn't till a couple of months ago), a bit of practice writing shell commands will be really helpful. 
+
+DataCamp and CodeCademy have some good courses with interactive exercises.
  
 If you're on a Windows machine, you'll be using Git Bash, which emulates Git but for Windows. 
 
 For this project, I used the terminal inside VS Code set to Git Bash. VS Code have really good instructional videos on their YouTube channel for how to use git and version control in their editor. 
 
-Here is an example of how version control was useful to me during this project: I'm quite new to Jupyter Notebooks and I made the mistake of writing all my code in a single cell 🤦‍♀️ I didn't want to mess up my working code in the process of chopping it up between code cells and markdown cells so I created a new branch where I experimented with how I wanted to arrange everything and after I was happy with the version on my branch, I merged it back into the original master copy. If anything had gone wrong as I tried different things, it would have been alright because I would have still had my copy on the main branch.
+Here is an example of how version control was useful to me during this project: 
+
+I'm quite new to Jupyter Notebooks and I made the mistake of writing all my code in a single cell 🤦‍♀️ 
+
+I didn't want to mess up my working code in the process of chopping it up between code cells and markdown cells so I created a new branch where I experimented with how I wanted to arrange everything and after I was happy with the version on my branch, I merged it back into the original master copy. If anything had gone wrong as I tried different things, it would have been alright because I would have still had my copy on the main branch.
 
