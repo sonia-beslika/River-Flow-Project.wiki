@@ -1,8 +1,7 @@
 GitHub is a cloud service that hosts version control repos (i.e. directories) and is great for showcasing your work and collaborating with others. 
 
 I found *GitHub For Dummies* a really helpful roadmap through GitHub, and for OU students it's available online through the OU Library: 
-  Guthals, S. (2023) *Github For Dummies*. Second edition. Hoboken, New Jersey: John Wiley & Sons, Inc.
- https://library-search.open.ac.uk/permalink/44OPN_INST/la9sg5/alma9952987781002316. 
+  Guthals, S. (2023) *Github For Dummies*, Second edition https://library-search.open.ac.uk/permalink/44OPN_INST/la9sg5/alma9952987781002316. 
 
 I topped up the book with YouTube videos but the book gave me the order in which to go about it.
 
