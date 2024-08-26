@@ -6,7 +6,7 @@ This YouTube video got me using Jupyter Notebooks in VS Code: https://youtu.be/h
 
 And this YouTube video got me using VS Code as my LaTeX editor: https://youtu.be/4lyHIQl4VM8?si=9oiSAtP8cZ3igPf2
 
-If you're quite partial to a book, this one is recent and available through the OU Library:Del Sole, A. (2023) *Visual Studio Code Distilled: Evolved Code Editing for Windows, MacOS, and Linux*, 3rd Edition https://library-search.open.ac.uk/permalink/44OPN_INST/kcmm4g/cdi_askewsholts_vlebooks_9781484294840
+If you're quite partial to a book, this one is recent and available through the OU Library: Del Sole, A. (2023) *Visual Studio Code Distilled: Evolved Code Editing for Windows, MacOS, and Linux*, 3rd Edition https://library-search.open.ac.uk/permalink/44OPN_INST/kcmm4g/cdi_askewsholts_vlebooks_9781484294840
 
 GitHub Copilot Chat is VS Code gives you clear steps to fixing any problem, it's amazing as a learning tool: https://youtu.be/Fi3AJZZregI?si=g5KHaQBqPOiGNHKU 
 
