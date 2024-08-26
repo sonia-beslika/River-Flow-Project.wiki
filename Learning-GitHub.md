@@ -5,7 +5,7 @@ I found *GitHub For Dummies* a really helpful roadmap through GitHub, and for OU
 
 I topped up the book with YouTube videos but the book gave me the order in which to go about it.
 
-To learn GitHub, you'll need to sign up for an account. After you've done that, if you're a student you can upgrade to a *pro* plan with your student credentials here: https://github.com/education/students. This will give you access to GitHub Copilot which is an invaluable resource.
+To learn GitHub, you'll need to sign up for an account. After you've done that, if you're a student you can upgrade to a *pro* plan with your student credentials here: https://github.com/education/students. This will give you access to GitHub Copilot which is an amazing resource.
 
 GitHub Pages is a cool feature: it means you can create websites for free!
 
