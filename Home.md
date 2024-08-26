@@ -8,4 +8,4 @@
 
 4. [Learning VS Code](https://github.com/sonia-beslika/river-flow/wiki/Learning-VS-Code)
 
-5. [Using AI tools]()
+5. [Using AI tools](https://github.com/sonia-beslika/river-flow/wiki/Using-AI-Tools)
