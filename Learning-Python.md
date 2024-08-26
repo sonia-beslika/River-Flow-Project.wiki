@@ -14,6 +14,6 @@ I will lay out what those tools were in the rest of this wiki!
 
 Some of the tasks that caused me the biggest trouble for this project were in the initial preparation of the data. 
 
-Any learning you do to get a handle on importing data, cleaning data or working with dates and time will be especially helpful. 
+Any learning you do to get a handle on importing data, cleaning data or working with dates and time will be really helpful. 
 
-I topped up my learning on data wrangling topics with DataCamp courses and troubleshooted my way out of confusing situations with GitHub Copilot in VS Code. 
+I topped up my learning on such data wrangling topics with DataCamp courses and troubleshooted my way out of confusing situations with GitHub Copilot in VS Code. 
