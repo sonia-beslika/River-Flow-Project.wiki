@@ -4,7 +4,7 @@ I found *GitHub For Dummies* a really helpful roadmap through GitHub, and for OU
 
 To learn GitHub, you'll need to sign up for an account. After you've done that, if you're a student you can upgrade to a *pro* plan with your student credentials here: https://github.com/education/students. This will give you access to GitHub Copilot which is an invaluable resource.
 
-GitHub Pages is a cool feature: it means you can create a personal portfolio website for free!
+GitHub Pages is a cool feature: it means you can create websites for free!
 
 The worst thing about learning Git and GitHub are all the strange words - this is a good page to bookmark: https://docs.github.com/en/get-started/learning-about-github/github-glossary
 
