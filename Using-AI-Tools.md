@@ -12,7 +12,7 @@ GitHub Copilot helped me find my way when things went wrong
 
 Some official documentation to understanding environments: https://code.visualstudio.com/docs/python/environments
 
-p.s and I can't guarantee it'll work for you, but the sequence of git bash commands that worked setting up the environment required for my project on my Windows machine (where *myenv* can be the chosen name for the environment) were
+I can't guarantee it'll work for you, but the sequence of git bash commands that worked setting up the environment required for my project on my Windows machine (where *myenv* can be the chosen name for the environment) were
 
 ```
 pip install virtualenv
