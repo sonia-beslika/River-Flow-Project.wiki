@@ -1,6 +1,6 @@
 GitHub Copilot Chat is VS Code gives you clear steps to fixing any problem, it's amazing as a learning tool: 
 
-https://youtu.be/Fi3AJZZregI?si=g5KHaQBqPOiGNHKU 
+Official intro 👉 https://youtu.be/Fi3AJZZregI?si=g5KHaQBqPOiGNHKU 
 
 It's a lifesaver when installations go wrong or you get error messages you don't understand. As a beginner, I would never have been able to fix those problems by myself!
 
