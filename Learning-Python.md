@@ -4,7 +4,7 @@ You can see some of the courses I completed here: https://www.datacamp.com/portf
 
 Prior to that, my very first introduction to Python was on the OU course [Physics and Space: SM123](https://www.open.ac.uk/courses/qualifications/details/sm123). 
 
-I worked through parts of [Earthlab](https://www.earthdatascience.org/courses/intro-to-earth-data-science/) in an [OU club](https://github.com/OU-Weather-and-Climate-Club) study buddy group which brought a lot of the resources in this wiki together 🫶 
+I worked through parts of [Earthlab](https://www.earthdatascience.org/courses/intro-to-earth-data-science/) in an [OU club](https://github.com/OU-Weather-and-Climate-Club) study buddy group and we helped each other figure out some of the tools described in this wiki 🫶 
 
 Learning environments like DataCamp and CodeCademy are convenient and in DataCamp each course is made up of 3-4 units; usually the first unit is available for free and it offers a lot of essential introductory material.
  
