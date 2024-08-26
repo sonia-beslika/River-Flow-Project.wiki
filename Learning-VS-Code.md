@@ -1,4 +1,6 @@
-Setting yourself up in an Integrated Developer Environment (IDE) editor will make your life a million times easier. 
+Setting yourself up in an Integrated Developer Environment (IDE) editor will make your life a million times easier.
+
+Here is an overview of popular choices: https://survey.stackoverflow.co/2023/#section-most-popular-technologies-integrated-development-environment
 
 I chose VS Code and I'm really happy with it. This is the official guide to installation: 
 
