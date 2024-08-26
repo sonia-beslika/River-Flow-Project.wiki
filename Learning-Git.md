@@ -4,7 +4,7 @@ Git is a unix-based command line program. If you have never used the terminal on
  
 If you're on a Windows machine, you'll be using Git Bash, which emulates Git but for Windows. 
 
-For this project, I used the terminal inside VS Code set to Git Bash. VS Code have really good instructional videos on their YouTube channel for how to use git and version control in their editor. 
+For this project, I used the terminal inside VS Code set to Git Bash. VS Code have really good instructional videos on their YouTube channel for how to use git and version control in their editor: https://youtu.be/i_23KUAEtUM?si=MB7wT5cZ_crWFXZv 
 
 Here is an example of how version control was useful to me during this project -
 I'm new to Jupyter Notebooks and I made the mistake of writing all my code in a single cell 🤦‍♀️ 
