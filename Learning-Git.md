@@ -1,6 +1,6 @@
 Git is a version control system that tracks changes and revisions to code.
 
-Git is a unix-based command line program. If you have never used the terminal on your computer (I hadn't till a couple of months ago), a bit of practice writing shell commands will be really helpful - DataCamp and CodeCademy have some good courses with interactive exercises. This is a helpful [YouTube git tutorial](https://www.youtube.com/watch?v=8JJ101D3knE?).
+Git is a unix-based command line program. If you have never used the terminal on your computer (I hadn't till a couple of months ago), a bit of practice writing shell commands will be really helpful - DataCamp and CodeCademy have some good courses with interactive exercises. This is a helpful [YouTube Git tutorial](https://www.youtube.com/watch?v=8JJ101D3knE?).
  
 If you're on a Windows machine, you'll be using Git Bash, which emulates Git but for Windows. 
 
